@@ -43,56 +43,56 @@ Error calculado entre los métodos
 
 Probado con valores de n = 2, 4, 40, 100, 1000
 
-Se ha utilizado el calculo del calculo de error
+Se ha utilizado n = 1000 para el calculo de error. Estos valores son los señalados
 
 Funcion 1:
 - val res7: Double = 7.333333333333333
 - val res8: Double = 7.333333333333333
 - val res9: Double = 7.333333333333333
 - val res10: Double = 7.333333333333335
-- val res11: Double = 7.333333333333333
+- val res11: Double = **7.333333333333333**
 
 Funcion 2:
 - val res12: Double = 8.0
 - val res13: Double = 8.0
 - val res14: Double = 8.0
 - val res15: Double = 8.0
-- val res16: Double = 8.0
+- val res16: Double = **8.0**
 
 Funcion 3:
 - val res17: Double = 4.666666666666667
 - val res18: Double = 3.4166666666666665
 - val res19: Double = 3.3333416666666675
 - val res20: Double = 3.333333546666667
-- val res21: Double = 3.333333333354668
+- val res21: Double = **3.333333333354668**
 
 Funcion 4:
 - val res22: Double = 1.0999999999999999
 - val res23: Double = 1.0987253487253488
 - val res24: Double = 1.0986123015088956
 - val res25: Double = 1.098612288997249
-- val res26: Double = 1.0986122886681426
+- val res26: Double = **1.0986122886681426**
 
 Funcion 5:
 - val res27: Double = 1.7188611518765928
 - val res28: Double = 1.7183188419217472
 - val res29: Double = 1.718281832187678
 - val res30: Double = 1.7182818285545043
-- val res31: Double = 1.7182818284590553
+- val res31: Double = **1.7182818284590553**
 
 Funcion 6:
 - val res32: Double = 0.8288488508162422
 - val res33: Double = 0.8284603742596234
 - val res34: Double = 0.8284271284508956
 - val res35: Double = 0.8284271248411307
-- val res36: Double = 0.8284271247462
+- val res36: Double = **0.8284271247462**
 
 Funcion 7:
 - val res37: Double = 0.7833333333333333
 - val res38: Double = 0.7853921568627452
 - val res39: Double = 0.7853981633950263
 - val res40: Double = 0.7853981633974384
-- val res41: Double = 0.7853981633974487
+- val res41: Double = **0.7853981633974487**
 
 ### Simpson 1/3 extendida
 

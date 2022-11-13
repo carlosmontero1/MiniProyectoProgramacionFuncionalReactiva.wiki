@@ -12,7 +12,7 @@ Error calculado entre los métodos
 - Simpson 1/3 extendida
 
 
-| f(x)............................... | Simpson 1/3 | Simpson 1/3 compuesta | Simpson 1/3 extendida | Valor Esperado |
+| f(x)....................................... | Simpson 1/3 | Simpson 1/3 compuesta | Simpson 1/3 extendida | Valor Esperado |
 | ------------- | :-------------: | :-------------: | :-------------: | -------------: |
 | _I_ = ∫<sub>3</sub><sup>5</sup> $\{-x^2+8x-12}$ _dx_ | 0.0033333333333329662 | 0.0033333333333329662 | 0.3366666666666669 | 7,33 |
 | _I_ = ∫<sub>0</sub><sup>2</sup> $\{3x^2}$ _dx_ | 0.0 | 0.0 | 4.333333333333334 | 8 |

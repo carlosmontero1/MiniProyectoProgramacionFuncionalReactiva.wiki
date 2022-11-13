@@ -43,6 +43,8 @@ Error calculado entre los métodos
 
 Probado con valores de n = 2, 4, 40, 100, 1000
 
+Se ha utilizado el calculo del calculo de error
+
 Funcion 1:
 - val res7: Double = 7.333333333333333
 - val res8: Double = 7.333333333333333

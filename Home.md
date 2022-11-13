@@ -27,6 +27,8 @@ Error calculado entre los métodos
 
 ### Simpson 1/3
 
+***
+
 - val res0: Double = 7.333333333333333
 - val res1: Double = 8.0
 - val res2: Double = 4.666666666666667
@@ -36,6 +38,8 @@ Error calculado entre los métodos
 - val res6: Double = 0.7833333333333333
 
 ### Simpson 1/3 compuesta
+
+***
 
 Probado con valores de n = 2, 4, 40, 100, 1000
 
@@ -89,6 +93,8 @@ Funcion 7:
 - val res41: Double = 0.7853981633974487
 
 ### Simpson 1/3 extendida
+
+***
 
 - val res42: Double = 7.666666666666667
 - val res43: Double = 3.6666666666666665

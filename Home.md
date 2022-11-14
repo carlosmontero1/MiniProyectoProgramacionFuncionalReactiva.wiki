@@ -98,7 +98,7 @@ Funcion 7:
 
 ***
 
-- val res42: Double = 7.666666666666667 &nbsp;  _funcion1_
+- val res42: Double = 7.666666666666667 &nbsp;      _funcion1_
 - val res43: Double = 3.6666666666666665 _funcion2_
 - val res44: Double = 2.3333333333333335 _funcion3_
 - val res45: Double = 1.388888888888889 _funcion4_

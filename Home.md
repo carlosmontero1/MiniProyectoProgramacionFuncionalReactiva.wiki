@@ -29,13 +29,13 @@ Error calculado entre los métodos
 
 ***
 
-- val res0: Double = 7.333333333333333
-- val res1: Double = 8.0
-- val res2: Double = 4.666666666666667
-- val res3: Double = 1.0999999999999999
-- val res4: Double = 1.7188611518765928
-- val res5: Double = 0.8288488508162422
-- val res6: Double = 0.7833333333333333
+- val res0: Double = 7.333333333333333 _funcion1_
+- val res1: Double = 8.0 _funcion2_
+- val res2: Double = 4.666666666666667 _funcion3_
+- val res3: Double = 1.0999999999999999 _funcion4_
+- val res4: Double = 1.7188611518765928 _funcion5_
+- val res5: Double = 0.8288488508162422 _funcion6_
+- val res6: Double = 0.7833333333333333 _funcion7_
 
 ### Simpson 1/3 compuesta
 
@@ -98,11 +98,11 @@ Funcion 7:
 
 ***
 
-- val res42: Double = 7.666666666666667
-- val res43: Double = 3.6666666666666665
-- val res44: Double = 2.3333333333333335
-- val res45: Double = 1.388888888888889
-- val res46: Double = 0.9530469714098407
-- val res47: Double = 1.9511844635310913
-- val res48: Double = 0.5833333333333334
+- val res42: Double = 7.666666666666667 _funcion1_
+- val res43: Double = 3.6666666666666665 _funcion2_
+- val res44: Double = 2.3333333333333335 _funcion3_
+- val res45: Double = 1.388888888888889 _funcion4_
+- val res46: Double = 0.9530469714098407 _funcion5_
+- val res47: Double = 1.9511844635310913 _funcion6_
+- val res48: Double = 0.5833333333333334 _funcion7_
 

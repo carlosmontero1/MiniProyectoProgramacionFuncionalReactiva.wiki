@@ -94,6 +94,16 @@ Funcion 7:
 - val res40: Double = 0.7853981633974384
 - val res41: Double = **0.7853981633974487**
 
+VALORES (CON N = 1000) UTILIZADOS EN EL CALCULO DE ERROR:
+
+Funcion 1: **7.333333333333333**
+Funcion 2: **8.0**
+Funcion 3: **3.333333333354668**
+Funcion 4: **1.0986122886681426**
+Funcion 5: **1.7182818284590553**
+Funcion 6: **0.8284271247462**
+Funcion 7: **0.7853981633974487**
+
 ### Simpson 1/3 extendida
 
 ***
